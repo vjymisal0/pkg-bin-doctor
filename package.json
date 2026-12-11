@@ -1,6 +1,6 @@
 {
   "name": "pkg-bin-doctor",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "funding": [
     "https://github.com/sponsors/vjymisal0",
     "https://buymeacoffee.com/vjymisal0"
@@ -28,7 +28,11 @@
     "shebang",
     "publish"
   ],
-  "author": "Vijay Misal",
+  "author": {
+    "name": "Vijay Misal",
+    "email": "misalvijay153@gmail.com",
+    "url": "https://github.com/vjymisal0"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
