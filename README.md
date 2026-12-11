@@ -1,5 +1,10 @@
 # pkg-bin-doctor
 
+[![npm version](https://img.shields.io/npm/v/pkg-bin-doctor.svg)](https://www.npmjs.com/package/pkg-bin-doctor)
+[![npm downloads](https://img.shields.io/npm/dm/pkg-bin-doctor.svg)](https://www.npmjs.com/package/pkg-bin-doctor)
+[![CI](https://github.com/vjymisal0/pkg-bin-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/vjymisal0/pkg-bin-doctor/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Check `package.json` `bin` entries before publishing a Node CLI package.
 
 It catches the boring mistakes that make installed CLIs fail:
