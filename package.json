@@ -1,7 +1,10 @@
 {
   "name": "pkg-bin-doctor",
-  "version": "0.1.4",
-  "funding": "https://github.com/sponsors/vjymisal0",
+  "version": "0.1.5",
+  "funding": [
+    "https://github.com/sponsors/vjymisal0",
+    "https://buymeacoffee.com/vjymisal0"
+  ],
   "description": "Check package.json bin entries before publishing a Node CLI package.",
   "type": "module",
   "bin": {
