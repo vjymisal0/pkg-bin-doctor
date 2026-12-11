@@ -45,3 +45,7 @@ The `pkg-bin-doctor` CLI checks that package `bin` entries point to executable f
 ```sh
 npx pkg-bin-doctor .
 ```
+
+## Support
+
+[Sponsor this project on GitHub](https://github.com/sponsors/vjymisal0).
