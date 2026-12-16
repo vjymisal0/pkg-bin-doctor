@@ -39,17 +39,17 @@ npx pkg-bin-doctor
 
 Small CLI packages often publish successfully but fail after install because the `bin` target is wrong or lacks a shebang. `pkg-bin-doctor` is a tiny pre-publish check for that exact problem.
 
-## License
-
-MIT
-
-## API
+## CLI
 
 The `pkg-bin-doctor` CLI checks that package `bin` entries point to executable files with valid shebangs.
 
 ```sh
 npx pkg-bin-doctor .
 ```
+
+## License
+
+MIT
 
 ## Support
 
