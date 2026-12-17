@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+
+- README follows the package standard: default badge style, License and Support sections.
+
 ## 0.1.6
 
 - Set the npm `author` field to Vijay Misal (https://github.com/vjymisal0).
