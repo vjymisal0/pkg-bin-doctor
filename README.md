@@ -10,7 +10,9 @@ Check `package.json` `bin` entries before publishing a Node CLI package.
 It catches the boring mistakes that make installed CLIs fail:
 
 - missing `bin` field
-- `bin` path points to a missing file
+- `bin` path points to a missing file, or to one outside the package folder
+- `bin` path has different capitals from the file, which works on Windows and macOS but not on Linux
+- `bin` entry has an empty command name
 - bin file has no shebang (`#!/usr/bin/env node`)
 - bin file is not executable on Unix-like systems
 
@@ -41,11 +43,20 @@ Small CLI packages often publish successfully but fail after install because the
 
 ## CLI
 
-The `pkg-bin-doctor` CLI checks that package `bin` entries point to executable files with valid shebangs.
-
 ```sh
-npx pkg-bin-doctor .
+pkg-bin-doctor [package-directory]
 ```
+
+It checks one package directory, the current one by default. `--help` or `-h` prints the usage.
+
+The exit code is 0 when every entry passes. It is 1 when an entry fails, or when `package.json` is missing or cannot be read. To check several packages, run it once for each.
+
+## Limits
+
+- It reads the package folder, not the packed file. Run your build first.
+- It checks that a file starts with a shebang, not that the program named there exists or that the script runs.
+- It does not check file permissions on Windows. npm makes `bin` files executable when it installs them, so that check matters most when you run the file straight from the folder.
+- It reads the `bin` field only, not `directories.bin`.
 
 ## License
 

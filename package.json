@@ -1,6 +1,6 @@
 {
   "name": "pkg-bin-doctor",
-  "version": "0.1.7",
+  "version": "0.2.0",
   "funding": [
     "https://github.com/sponsors/vjymisal0",
     "https://buymeacoffee.com/vjymisal0"
@@ -41,7 +41,7 @@
   "bugs": {
     "url": "https://github.com/vjymisal0/pkg-bin-doctor/issues"
   },
-  "homepage": "https://github.com/vjymisal0/pkg-bin-doctor#readme",
+  "homepage": "https://pkg-bin-doctor.vijaymisal.tech",
   "engines": {
     "node": ">=18"
   }
